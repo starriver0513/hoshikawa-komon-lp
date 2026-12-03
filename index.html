@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AI丸投げ構築 × SNS & Webマーケティング自動化『星川顧問』｜グループ顧問塾</title>
+<meta name="description" content="星川が実務で使っているWeb・SNSマーケのスキル約200個をお渡しし、あなたの事業の情報で直して使う方法を1年間サポートします。">
+<meta property="og:title" content="AI丸投げ構築 × SNS & Webマーケティング自動化『星川顧問』">
+<meta property="og:description" content="スキル約200個と、直し方の1年サポート。プランは①グループ顧問と②個別構築の2つ。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://starriver0513.github.io/hoshikawa-komon-lp/img/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--pale:#EEF3FB;--cobalt:#0047AB;--navy:#0B1E4A;--navy2:#0A2A6B;--yellow:#FFD400;--ink:#1B2540;--muted:#5A6478;--line:#D6DFEE}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;color:var(--ink);background:var(--white);line-height:1.8;font-size:16px;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+section.pale{background:var(--pale)}
+section.navy{background:var(--navy);color:#fff}
+h2{font-size:30px;line-height:1.45;font-weight:900;color:var(--navy);margin-bottom:28px;letter-spacing:.02em}
+.navy h2{color:#fff}
+h2 .mark{background:linear-gradient(transparent 62%,var(--yellow) 62%)}
+.navy h2 .mark{background:none;color:var(--yellow)}
+h3{font-size:20px;font-weight:900;color:var(--navy);margin-bottom:8px}
+p+p{margin-top:12px}
+.lead{font-size:18px}
+.small{font-size:13px;color:var(--muted)}
+.navy .small{color:#C9D4EA}
+.kakunin{display:inline-block;background:var(--yellow);color:#111;font-size:12px;font-weight:700;padding:2px 10px;border-radius:4px;margin:6px 0;line-height:1.6}
+/* 確認用の帯 */
+.review{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 12px;line-height:1.6}
+.review b{color:var(--yellow)}
+/* ボタン */
+.btn{display:block;max-width:440px;margin:28px auto 0;background:var(--yellow);color:#111;font-weight:900;font-size:20px;text-align:center;text-decoration:none;padding:18px 16px;border-radius:999px;box-shadow:0 6px 0 #C9A800;transition:transform .1s}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #C9A800}
+.btn small{display:block;font-size:12px;font-weight:700}
+.btn-note{text-align:center;margin-top:10px}
+/* FV */
+.fv{background:linear-gradient(180deg,#fff 0%,var(--pale) 100%);padding:40px 0 56px;overflow:hidden}
+.fv-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center}
+.fv .series{font-size:15px;font-weight:700;color:var(--cobalt);letter-spacing:.02em}
+.fv h1{font-size:46px;line-height:1.25;font-weight:900;color:var(--navy);margin:6px 0 10px}
+.fv .tag{display:inline-block;background:var(--cobalt);color:#fff;font-weight:900;font-size:18px;padding:4px 14px;border-radius:4px}
+.fv .catch{font-size:28px;font-weight:900;line-height:1.5;color:var(--navy);margin:20px 0 12px}
+.fv .catch .y{background:linear-gradient(transparent 60%,var(--yellow) 60%)}
+.fv .plans{display:flex;gap:10px;margin:18px 0 6px;flex-wrap:wrap}
+.fv .plans div{background:#fff;border:2px solid var(--cobalt);border-radius:8px;padding:8px 14px;font-weight:900;color:var(--navy)}
+.fv .plans b{color:var(--cobalt);font-size:22px}
+.fv .prof{margin-top:14px;font-size:14px;color:var(--muted)}
+.fv .prof b{color:var(--navy);font-size:16px}
+/* 数字 */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 20px}
+.stat{background:#fff;border-radius:10px;padding:18px 10px;text-align:center;border:1px solid var(--line)}
+.stat .n{font-size:40px;font-weight:900;color:var(--cobalt);line-height:1.1}
+.stat .n small{font-size:18px}
+.stat .l{font-size:14px;font-weight:700;color:var(--navy)}
+.terms{background:#fff;border-left:4px solid var(--cobalt);padding:12px 16px;font-size:14px;margin:16px 0}
+.ev{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:16px;background:#fff}
+.ev figcaption{font-size:12px;color:var(--muted);padding:6px 10px;border-top:1px solid var(--line)}
+/* 前と今 */
+.ba{display:grid;gap:16px}
+.ba-row{background:#fff;border-radius:10px;padding:18px 20px;border:1px solid var(--line)}
+.ba-row h3{margin-bottom:10px}
+.ba-row .b,.ba-row .a{display:flex;gap:12px;align-items:baseline}
+.ba-row .b span:first-child,.ba-row .a span:first-child{flex:0 0 auto;font-size:12px;font-weight:900;padding:1px 8px;border-radius:3px}
+.ba-row .b span:first-child{background:#E4E7EE;color:#555}
+.ba-row .a span:first-child{background:var(--cobalt);color:#fff}
+.ba-row .a{font-weight:900;color:var(--navy);margin-top:4px}
+/* リスト */
+ul.dots{list-style:none}
+ul.dots li{padding-left:1.3em;position:relative;margin:6px 0}
+ul.dots li::before{content:"";position:absolute;left:0;top:.7em;width:.55em;height:.55em;background:var(--cobalt);border-radius:50%}
+.navy ul.dots li::before{background:var(--yellow)}
+ol.steps{list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:12px 0 12px 52px;border-bottom:1px dashed var(--line)}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:36px;height:36px;border-radius:50%;background:var(--cobalt);color:#fff;font-weight:900;text-align:center;line-height:36px}
+.box{background:#fff;border-radius:12px;padding:24px;border:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box h3 .who{display:inline-block;background:var(--navy);color:#fff;font-size:13px;padding:1px 10px;border-radius:3px;margin-right:8px;vertical-align:middle}
+.quote{font-size:22px;font-weight:900;color:var(--navy);margin-top:24px;text-align:center}
+/* サポート */
+.sup{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sup .card{background:#fff;border-radius:12px;padding:16px 12px;text-align:center;border:1px solid var(--line)}
+.sup .card img{width:84px;height:84px;margin:0 auto 8px;border-radius:12px}
+.sup .card h3{font-size:16px;margin-bottom:4px}
+.sup .card p{font-size:13px;line-height:1.6;color:var(--muted)}
+.sup .card .k{display:inline-block;background:var(--pale);color:var(--cobalt);font-weight:900;font-size:12px;padding:0 8px;border-radius:3px;margin-bottom:6px}
+/* エージェント */
+.flowbar{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 18px}
+.flowbar span{background:var(--navy);color:#fff;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px}
+.flowbar i{font-style:normal;color:var(--cobalt);font-weight:900;align-self:center}
+.agents{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.agents div{text-align:center;font-size:13px;font-weight:700;color:var(--navy);line-height:1.4}
+.agents img{width:72px;height:72px;margin:0 auto 6px;border-radius:12px;background:#fff}
+/* プラン */
+.plans2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plan{background:#fff;border-radius:14px;overflow:hidden;border:2px solid var(--line)}
+.plan.p2{border-color:var(--cobalt)}
+.plan .hd{background:var(--navy);color:#fff;padding:12px 18px;font-weight:900;font-size:20px}
+.plan.p2 .hd{background:var(--cobalt)}
+.plan .bd{padding:16px 18px}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;margin-top:24px;font-size:15px}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:10px 8px;text-align:center}
+table.cmp th{background:var(--navy);color:#fff}
+table.cmp td:first-child{text-align:left;font-weight:700;color:var(--navy);background:#F7F9FD}
+table.cmp .ok{color:var(--cobalt);font-weight:900}
+table.cmp .no{color:#9AA3B5}
+/* 講座との違い */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vs .box.hl{border:2px solid var(--cobalt)}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+/* 星川 */
+.prof-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.prof-grid img{border-radius:12px}
+.prof-grid .name{font-size:30px;font-weight:900}
+.prof-grid .say{font-size:18px;font-weight:700;color:var(--yellow);margin:8px 0 14px}
+/* 料金 */
+.price{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.price .box{text-align:center}
+.price .yen{font-size:56px;font-weight:900;color:var(--cobalt);line-height:1.1;margin:6px 0}
+.price .yen small{font-size:22px}
+.price .first{display:inline-block;background:var(--yellow);font-weight:900;padding:2px 12px;border-radius:4px;font-size:15px}
+.ladder{margin-top:14px;font-size:14px;text-align:left}
+.ladder div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 2px}
+.ladder div:first-child{font-weight:900;color:var(--cobalt)}
+/* FAQ */
+details{background:#fff;border-radius:10px;margin-bottom:10px;border:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:16px 44px 16px 52px;font-weight:900;color:var(--navy);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"Q";position:absolute;left:16px;top:13px;width:26px;height:26px;background:var(--cobalt);color:#fff;border-radius:50%;text-align:center;line-height:26px;font-size:14px}
+summary::after{content:"＋";position:absolute;right:16px;top:14px;color:var(--cobalt);font-weight:900}
+details[open] summary::after{content:"－"}
+details .a{padding:0 18px 16px 52px;position:relative}
+details .a::before{content:"A";position:absolute;left:16px;top:0;width:26px;height:26px;background:var(--yellow);border-radius:50%;text-align:center;line-height:26px;font-size:14px;font-weight:900}
+/* 流れ */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
+.flow div{background:#fff;border-radius:12px;padding:12px 6px;border:1px solid var(--line);font-size:14px;font-weight:700;color:var(--navy);line-height:1.5}
+.flow img{width:72px;height:72px;margin:0 auto 6px;border-radius:10px}
+.flow .num{display:block;color:var(--cobalt);font-weight:900;font-size:13px}
+footer{background:var(--navy);color:#C9D4EA;font-size:13px;text-align:center;padding:28px 20px 100px}
+footer a{color:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(11,30,74,.95);padding:10px 16px;display:none;z-index:10}
+.sticky .btn{margin:0 auto;font-size:17px;padding:12px;box-shadow:none}
+@media (max-width:760px){
+ section{padding:52px 0}
+ h2{font-size:24px}
+ .fv{padding:24px 0 40px}
+ .fv-grid,.two,.plans2,.vs,.fit,.prof-grid,.price{grid-template-columns:1fr}
+ .fv h1{font-size:36px}
+ .fv .catch{font-size:22px}
+ .fv-img{order:-1;max-width:420px;margin:0 auto}
+ .stat .n{font-size:30px}
+ .sup{grid-template-columns:repeat(2,1fr)}
+ .agents{grid-template-columns:repeat(3,1fr)}
+ .flow{grid-template-columns:1fr}
+ .flow div{display:flex;align-items:center;gap:12px;text-align:left;padding:10px 12px}
+ .flow img{width:56px;height:56px;margin:0}
+ table.cmp{font-size:13px}
+ .price .yen{font-size:46px}
+ .sticky{display:block}
+}
+</style>
+</head>
+<body>
+
+<div class="review">確認用のページです（星川さんの確認前・検索には出ません）。<b>黄色の札</b>は、決まったら差し替える所です。</div>
+
+<!-- 01 ファーストビュー -->
+<header class="fv" id="top">
+ <div class="wrap fv-grid">
+  <div>
+   <div class="series">AI丸投げ構築 × SNS & Webマーケティング自動化</div>
+   <h1>『星川顧問』</h1>
+   <span class="tag">グループ顧問塾</span>
+   <p class="catch">社員0人で回している<br><span class="y">星川のAI環境を、あなたの事業に</span></p>
+   <p>Web・SNSマーケの仕事を任せるスキルを<b>約200個</b>お渡しし、あなたの事業の情報で直して使う方法を<b>1年間</b>サポートします。</p>
+   <div class="plans">
+    <div>① グループ顧問　<b>128万円</b>から</div>
+    <div>② 個別構築　<b>220万円</b>から</div>
+   </div>
+   <span class="kakunin">要確認：税込か税抜か</span>
+   <p class="prof">AIを使ったひとり会社で年商9,000万円を達成した<br><b>星川ユウヤ</b></p>
+  </div>
+  <div class="fv-img"><img src="img/hero.webp" alt="星川顧問のイメージ（ノートPCとAIの仕事の流れ）" width="1066" height="1024"></div>
+ </div>
+ <div class="wrap">
+  <a class="btn js-reserve" href="#flow">個別相談を予約する<small>面談のあとに、ご案内した方だけがお申し込みできます</small></a>
+  <p class="btn-note"><span class="kakunin">要確認：予約ページのURL</span></p>
+ </div>
+</header>
+
+<!-- 02 星川の環境 -->
+<section class="pale" id="env">
+ <div class="wrap">
+  <h2>星川の会社で、<span class="mark">いま動いているAI</span></h2>
+  <p class="small">2026年11月8日時点</p>
+  <div class="stats">
+   <div class="stat"><div class="n">81<small>本</small></div><div class="l">スキル</div></div>
+   <div class="stat"><div class="n">16<small>件</small></div><div class="l">稼働中の定期実行</div></div>
+   <div class="stat"><div class="n">0<small>人</small></div><div class="l">法人の社員</div></div>
+  </div>
+  <figure class="ev"><img src="img/ev22.webp" alt="スキル81本と定期実行16件の実画面" width="1400" height="241" loading="lazy"><figcaption>スキル81本と、稼働中の定期実行16件のターミナル実画面（2026-11-10撮影）</figcaption></figure>
+  <div class="terms">
+   <b>スキル</b>＝仕事の進め方を書いて、AIに読ませるファイル<br>
+   <b>定期実行</b>＝毎朝・毎週など、決めた時間にAIが仕事を始める仕組み
+  </div>
+  <p>動画の編集、X記事、セミナーのアーカイブを、スキルと定期実行で回しています。</p>
+ </div>
+</section>
+
+<!-- 03 前と今 -->
+<section id="before-after">
+ <div class="wrap">
+  <h2>前と今</h2>
+  <div class="ba">
+   <div class="ba-row">
+    <h3>動画編集</h3>
+    <div class="b"><span>前</span><span>外注で1本5〜6万円、自分でやると6時間</span></div>
+    <div class="a"><span>今</span><span>入力10秒、1時間後に編集済みの動画</span></div>
+    <figure class="ev"><img src="img/ev18.webp" alt="外注費と6時間を話している動画のコマ" width="1400" height="461" loading="lazy"><figcaption>AIマーケちゃんねる No.19 本編 0:47・0:54 のコマ（https://youtu.be/J-DLhjPDwzY）</figcaption></figure>
+   </div>
+   <div class="ba-row">
+    <h3>X記事</h3>
+    <div class="b"><span>前</span><span>手書きで2時間〜日をまたいで3日</span></div>
+    <div class="a"><span>今</span><span>入力15秒、あとは待つ</span></div>
+   </div>
+   <div class="ba-row">
+    <h3>セミナーのアーカイブ</h3>
+    <div class="a"><span>今</span><span>終わった10分後に、ページ・リンク・お知らせ文がそろう</span></div>
+   </div>
+   <div class="ba-row">
+    <h3>ショート動画</h3>
+    <div class="a"><span>今</span><span>9月からの約50日で147本（10/19時点）</span></div>
+    <figure class="ev"><img src="img/ev15.webp" alt="ショート動画の本数の集計" width="1400" height="787" loading="lazy"><figcaption>YouTube Data API で集計したショート動画の本数（2026-09-09〜10-16公開）</figcaption></figure>
+   </div>
+  </div>
+  <p class="small" style="margin-top:16px">ここまでの数字は、星川自身の環境のものです。ご自身の事業で同じ数字になることは約束しません。</p>
+ </div>
+</section>
+
+<!-- 04 悩み -->
+<section class="navy" id="pain">
+ <div class="wrap">
+  <h2>この環境を、自分の事業で<br><span class="mark">組む時間がない</span></h2>
+  <ul class="dots lead">
+   <li>実務の大半を、自分で回している</li>
+   <li>日々のやることに追われて、自分の商品が後回しになる</li>
+   <li>AIの勉強も、業務が忙しくて後回しになる</li>
+  </ul>
+  <p class="quote" style="color:#fff">AIが要るのは分かっている。<br>でも、組む時間がない。</p>
+ </div>
+</section>
+
+<!-- 05 やること -->
+<section class="pale" id="todo">
+ <div class="wrap">
+  <h2>この環境を事業に入れる時に<br><span class="mark">やることは5つ</span>あります</h2>
+  <ol class="steps lead">
+   <li>事業の情報をフォルダに整理する</li>
+   <li>お客さんの声と過去の発信を、AIが読める資料にする</li>
+   <li>毎回やる仕事をスキルにする</li>
+   <li>定期実行を組む</li>
+   <li>AIが作った物を確認して、スキルを直す</li>
+  </ol>
+  <p style="margin-top:18px">星川の動画編集スキルは、テストとレビューを11回繰り返して作りました。1本のスキルでも、作って終わりではありません。</p>
+  <figure class="ev"><img src="img/ev14.webp" alt="動画編集スキルのテストとレビュー11回の記録" width="1400" height="525" loading="lazy"><figcaption>動画編集スキルの変更記録（2026-10-13）</figcaption></figure>
+ </div>
+</section>
+
+<!-- 06 星川顧問とは -->
+<section id="about">
+ <div class="wrap">
+  <h2>全部を自分で作る時間がないなら<br><span class="mark">星川に丸投げしてください</span></h2>
+  <div class="two">
+   <div class="box">
+    <h3><span class="who">星川</span>がやること</h3>
+    <ul class="dots">
+     <li>星川が実務で使っているスキルをお渡しする</li>
+     <li>あなたの事業の情報でスキルを直す方法を教える</li>
+     <li>個別チャットで依頼をもらえば、星川側でスキルを書き換えてお渡しする</li>
+    </ul>
+   </div>
+   <div class="box">
+    <h3><span class="who">ご自身</span>がやること</h3>
+    <ul class="dots">
+     <li>何をやるかを決める</li>
+     <li>事業の情報（お客さんの声・過去の発信）を渡す</li>
+     <li>最後のチェックをする</li>
+    </ul>
+   </div>
+  </div>
+  <p style="margin-top:20px;text-align:center">仕事の中身を知っているのは、あなたの会社だけです。<br>だから、あなたの事業の情報を入れて直します。</p>
+ </div>
+</section>
+
+<!-- 07 共通のサポート -->
+<section class="pale" id="support">
+ <div class="wrap">
+  <h2>①②<span class="mark">共通のサポート</span></h2>
+  <div class="sup">
+   <div class="card"><img src="img/s_chat.webp" alt="" width="320" height="320" loading="lazy"><span class="k">1年</span><h3>個別チャット</h3><p>質問とスキルを直す依頼を、1社ずつ受けます。必要なら星川側でスキルを書き換えてお渡しします。</p></div>
+   <div class="card"><img src="img/s_loom.webp" alt="" width="320" height="320" loading="lazy"><span class="k">無期限</span><h3>Loom添削</h3><p>送ってもらった成果物とスキルの使い方に、Loomの動画でFBを返します。サービスが続く限り、期限はありません。</p></div>
+   <div class="card"><img src="img/s_live.webp" alt="" width="320" height="320" loading="lazy"><span class="k">月1回</span><h3>AI実演LIVE</h3><p>星川が実際にAIを動かして見せます。</p></div>
+   <div class="card"><img src="img/s_tensaku.webp" alt="" width="320" height="320" loading="lazy"><span class="k">月1回</span><h3>グループLIVE添削</h3><p>参加者の成果物を、LIVEでその場で直します。</p></div>
+   <div class="card"><img src="img/s_offkai.webp" alt="" width="320" height="320" loading="lazy"><span class="k">2か月に1回ほど</span><h3>オフ会</h3><p>東京・大阪で開きます。</p></div>
+   <div class="card"><img src="img/s_skills.webp" alt="" width="320" height="320" loading="lazy"><span class="k">約200個</span><h3>スキルの配布</h3><p>ローンチ後1か月ほどで、順番にお渡しします。</p></div>
+   <div class="card"><img src="img/s_1year.webp" alt="" width="320" height="320" loading="lazy"><span class="k">1年が過ぎても</span><h3>無期限で続くこと</h3><p>イベントへの参加と、スキルのアップデートは無期限です。</p></div>
+   <div class="card"><img src="img/s_3people.webp" alt="" width="320" height="320" loading="lazy"><span class="k">3名まで</span><h3>サポートする人数</h3><p>経営者1名＋スタッフ2名まで、合計3名です。</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 07b お渡しするスキル -->
+<section id="skills">
+ <div class="wrap">
+  <h2>Web・SNSマーケの仕事を<br><span class="mark">媒体ごとのエージェントに分けて、約200個</span></h2>
+  <div class="flowbar"><span>リサーチ</span><i>→</i><span>企画</span><i>→</i><span>台本</span><i>→</i><span>画像・動画</span><i>→</i><span>投稿</span><i>→</i><span>数字の取得</span></div>
+  <p style="text-align:center;margin-bottom:20px">1つの媒体の仕事を、工程ごとにスキルにしています。</p>
+  <div class="agents">
+   <div><img src="img/a_research.webp" alt="" width="320" height="320" loading="lazy">リサーチ</div>
+   <div><img src="img/a_x.webp" alt="" width="320" height="320" loading="lazy">X</div>
+   <div><img src="img/a_threads.webp" alt="" width="320" height="320" loading="lazy">Threads</div>
+   <div><img src="img/a_instagram.webp" alt="" width="320" height="320" loading="lazy">Instagram</div>
+   <div><img src="img/a_youtube.webp" alt="" width="320" height="320" loading="lazy">YouTube</div>
+   <div><img src="img/a_short.webp" alt="" width="320" height="320" loading="lazy">ショート動画</div>
+   <div><img src="img/a_line.webp" alt="" width="320" height="320" loading="lazy">LINE</div>
+   <div><img src="img/a_lp.webp" alt="" width="320" height="320" loading="lazy">LP・Web</div>
+   <div><img src="img/a_seminar.webp" alt="" width="320" height="320" loading="lazy">セミナー</div>
+   <div><img src="img/a_ads.webp" alt="" width="320" height="320" loading="lazy">広告</div>
+   <div><img src="img/a_sales.webp" alt="" width="320" height="320" loading="lazy">個別相談・セールス</div>
+   <div><img src="img/a_ops.webp" alt="" width="320" height="320" loading="lazy">運用・効率化</div>
+  </div>
+  <p style="text-align:center;margin-top:14px"><span class="kakunin">要確認：エージェントの最終の一覧と、1つずつのスキル数</span></p>
+  <p class="small" style="text-align:center">講義や商品づくりのスキルは入っていません。</p>
+ </div>
+</section>
+
+<!-- 10a 2つのプラン -->
+<section class="pale" id="plans">
+ <div class="wrap">
+  <h2>プランは<span class="mark">2つ</span></h2>
+  <div class="plans2">
+   <div class="plan">
+    <img src="img/plan_group.webp" alt="" width="1200" height="800" loading="lazy">
+    <div class="hd">① グループ顧問</div>
+    <div class="bd">お渡ししたスキルを、直し方を学んでご自身の会社で使っていくプラン</div>
+   </div>
+   <div class="plan p2">
+    <img src="img/plan_kobetsu.webp" alt="" width="1200" height="800" loading="lazy">
+    <div class="hd">② 個別構築</div>
+    <div class="bd">①の全部に加えて、星川側であなた専用のフォルダとスキルを作って納品するプラン</div>
+   </div>
+  </div>
+  <p style="text-align:center"><span class="kakunin">要確認：プランの正式名</span></p>
+  <table class="cmp">
+   <tr><th></th><th>①</th><th>②</th></tr>
+   <tr><td>個別チャット</td><td class="ok">あり</td><td class="ok">あり</td></tr>
+   <tr><td>Loom添削</td><td class="ok">無期限</td><td class="ok">無期限</td></tr>
+   <tr><td>月1のAI実演LIVE</td><td class="ok">あり</td><td class="ok">あり</td></tr>
+   <tr><td>月1のLIVE添削</td><td class="ok">あり</td><td class="ok">あり</td></tr>
+   <tr><td>2か月に1回のオフ会</td><td class="ok">あり</td><td class="ok">あり</td></tr>
+   <tr><td>スキル約200個</td><td class="ok">あり</td><td class="ok">あり</td></tr>
+   <tr><td>個別MTG</td><td class="no">なし</td><td class="ok">3回</td></tr>
+   <tr><td>専用フォルダとスキルの構築・納品</td><td class="no">なし</td><td class="ok">あり</td></tr>
+   <tr><td>スキルを直す方法のレクチャー</td><td class="no">－</td><td class="ok">あり</td></tr>
+  </table>
+  <div class="box" style="margin-top:24px">
+   <h3>②の進め方</h3>
+   <ol class="steps">
+    <li>キックオフMTGで、仕事と情報を伺う</li>
+    <li>星川のスキルをもとに、あなたの情報を入れて、仕事を任せるスキルを組む</li>
+    <li>2か月に1回のMTG（キックオフを含めて合計3回）</li>
+    <li>あなた専用のフォルダ（ディレクトリ）を作って納品</li>
+    <li>直し方のレクチャーを、サポートの1回として行う</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<!-- 08 講座との違い -->
+<section id="vs">
+ <div class="wrap">
+  <h2>自分で学んで作るなら<br><span class="mark">講座で足ります</span></h2>
+  <div class="vs">
+   <div class="box"><h3>AIマーケティング構築講座</h3><p>自分で手順を学んで、自分で作る</p></div>
+   <div class="box hl"><h3>星川顧問</h3><p>スキルは星川がお渡しし、直し方まで1年間サポート</p></div>
+  </div>
+  <p style="text-align:center"><span class="kakunin">要確認：星川顧問に講座が付くか、講座を受講中の方の扱い</span></p>
+  <div class="fit">
+   <div class="box">
+    <h3>向いている方</h3>
+    <ul class="dots">
+     <li>講座・コンサル・顧問・コンテンツ販売をしている</li>
+     <li>自分の時間を、何をやるかの判断に使いたい</li>
+     <li>お渡ししたスキルを、自分の会社で直して使いたい</li>
+    </ul>
+   </div>
+   <div class="box">
+    <h3>向いていない方</h3>
+    <ul class="dots">
+     <li>AIに一切触りたくない</li>
+     <li>何をやるかの判断まで任せたい</li>
+     <li>売上などの成果の保証を求めている</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 09 星川ユウヤについて -->
+<section class="navy" id="profile">
+ <div class="wrap prof-grid">
+  <div>
+   <div class="name">星川ユウヤ</div>
+   <p class="say">「ただAIに詳しいだけじゃ意味ないっていう。」</p>
+   <p>19歳でSNS運用代行から事業を始め、インスタ・YouTubeの運用代行、Lステップ構築、セミナープロデュース、コンテンツ販売、営業代行をプレイヤーとして経験しました。</p>
+   <span class="kakunin">要確認：経歴の表記</span>
+   <p>いまは、おさるAIチームのマーケティング責任者と、AIマーケティング構築講座の講師をしています。表に出ない側で、講座の売上を作る仕事をしてきました。</p>
+   <p>星川が講師を務めるAIマーケティング構築講座は、2026年2月から6月までの販売で講座全体の売上3億円（決済の合計・税込。星川個人の売上ではありません）。</p>
+   <span class="kakunin">要確認：3億円の表記（決済の合計は約3億3,198万円）</span>
+  </div>
+  <div><img src="img/hoshikawa.webp" alt="オフ会で受講生の質問に答える星川ユウヤ" width="730" height="853" loading="lazy"></div>
+ </div>
+</section>
+
+<!-- 10 料金 -->
+<section class="pale" id="price">
+ <div class="wrap">
+  <h2>料金</h2>
+  <div class="price">
+   <div class="box">
+    <h3>① グループ顧問</h3>
+    <div class="yen">128<small>万円</small></div>
+    <span class="first">最初の15社だけの価格です</span>
+    <div class="ladder">
+     <div><span>1〜15社目</span><span>128万円</span></div>
+     <div><span>16〜30社目</span><span>143万円</span></div>
+     <div><span>31〜45社目</span><span>158万円</span></div>
+    </div>
+    <p class="small" style="margin-top:8px">15社ご成約ごとに15万円ずつ上がります</p>
+   </div>
+   <div class="box">
+    <h3>② 個別構築</h3>
+    <div class="yen">220<small>万円</small></div>
+    <span class="first">最初の5社だけの価格です</span>
+    <div class="ladder">
+     <div><span>1〜5社目</span><span>220万円</span></div>
+     <div><span>6〜10社目</span><span>245万円</span></div>
+     <div><span>11〜15社目</span><span>270万円</span></div>
+    </div>
+    <p class="small" style="margin-top:8px">5社ご成約ごとに25万円ずつ上がります</p>
+   </div>
+  </div>
+  <p style="text-align:center;margin-top:12px"><span class="kakunin">要確認：税込か税抜か</span> <span class="kakunin">要確認：お支払い方法（カード一括・銀行振込）と分割の有無</span></p>
+  <p style="text-align:center;margin-top:8px;font-weight:700">期間はどちらも1年。サポートは3名まで。</p>
+  <p class="small" style="text-align:center;margin-top:8px">星川顧問は、売上・集客・業務時間の削減などの成果を保証する商品ではありません。</p>
+ </div>
+</section>
+
+<!-- 11 よくある質問 -->
+<section id="faq">
+ <div class="wrap">
+  <h2>よくある質問</h2>
+  <details><summary>①と②は、どちらを選べばいいですか。</summary><div class="a">お渡ししたスキルを、ご自身で直して使っていくなら①です。あなた専用のフォルダとスキルを、星川側で作って納品してほしいなら②です。迷う場合は、個別相談で今の事業を伺ってお伝えします。</div></details>
+  <details><summary>星川さんの環境を、そのまま渡してもらえますか。</summary><div class="a">スキルはお渡ししますが、星川の事業の情報は入っていません。あなたの事業の情報を入れて直す方法をお伝えします。</div></details>
+  <details><summary>AIに詳しくなくても申し込めますか。</summary><div class="a">申し込めます。直し方は、個別チャット・Loom添削・月1のLIVE添削でお伝えします。</div></details>
+  <details><summary>スタッフも使えますか。</summary><div class="a">経営者1名とスタッフ2名まで、合計3名をサポートします。</div></details>
+  <details><summary>Zoomなどで個別に話せますか。</summary><div class="a">①は個別のZoomはありません。個別チャットとLoomで受けます。②は個別MTGが3回あります（キックオフと、2か月に1回）。</div></details>
+  <details><summary>スキルはいつ届きますか。</summary><div class="a">ローンチ後1か月ほどで、順番にお渡しします。</div></details>
+  <details><summary>1年が終わったら、どうなりますか。</summary><div class="a">イベントへの参加と、スキルのアップデートは無期限で続きます。LoomでのFBも、サービスが続く限り期限はありません。<br><span class="kakunin">要確認：個別チャットは1年で終わることの書き方</span></div></details>
+  <details><summary>個別相談を受けると、その場で契約になりますか。</summary><div class="a">なりません。面談は審査を兼ねています。星川が導入できると判断した方に、契約書と決済リンクをお送りします。</div></details>
+  <details><summary>分割払いはできますか。</summary><div class="a"><span class="kakunin">要確認：分割払いの有無</span></div></details>
+ </div>
+</section>
+
+<!-- 12 お申し込みの流れ -->
+<section class="pale" id="flow">
+ <div class="wrap">
+  <h2>お申し込みの流れ</h2>
+  <div class="flow">
+   <div><img src="img/f_reserve.webp" alt="" width="320" height="320" loading="lazy"><span><span class="num">STEP 1</span>個別相談を予約する</span></div>
+   <div><img src="img/f_mendan.webp" alt="" width="320" height="320" loading="lazy"><span><span class="num">STEP 2</span>面談（審査）<br><small>事業の内容を伺って、星川が導入できるかを判断します</small></span></div>
+   <div><img src="img/f_contract.webp" alt="" width="320" height="320" loading="lazy"><span><span class="num">STEP 3</span>合格した方に、契約書と決済リンクをお送りします</span></div>
+   <div><img src="img/f_pay.webp" alt="" width="320" height="320" loading="lazy"><span><span class="num">STEP 4</span>決済</span></div>
+  </div>
+  <div class="box" style="margin-top:24px">
+   <h3>入ってからの流れ</h3>
+   <span class="kakunin">要確認：順番</span>
+   <ol class="steps">
+    <li>グループチャットと個別チャットへご招待</li>
+    <li>スキルを順番にお渡し（ローンチ後1か月ほどで）</li>
+    <li>月1のAI実演LIVEとLIVE添削に参加</li>
+    <li>個別チャットで、スキルを直す依頼と質問</li>
+   </ol>
+   <p class="small" style="margin-top:10px">②は、キックオフMTGから専用フォルダの構築を始めます。</p>
+  </div>
+  <p style="text-align:center;margin-top:14px"><span class="kakunin">要確認：募集期間</span></p>
+  <a class="btn js-reserve" href="#flow">個別相談を予約する<small>面談のあとに、ご案内した方だけがお申し込みできます</small></a>
+  <p class="btn-note"><span class="kakunin">要確認：予約ページのURL</span></p>
+ </div>
+</section>
+
+<footer>
+ <p>運営：合同会社Prosolv Studio</p>
+ <p><a href="https://utage-system.com/p/YJNW8iJBYgXS" target="_blank" rel="noopener">特定商取引法に基づく表記</a></p>
+ <p style="margin-top:8px">© Prosolv Studio</p>
+</footer>
+
+<div class="sticky"><a class="btn js-reserve" href="#flow">個別相談を予約する</a></div>
+
+<script>
+// 予約ページのURLが決まったら、ここに入れるだけで全部のボタンの行き先が変わる
+var RESERVE_URL = "";
+if (RESERVE_URL) {
+  document.querySelectorAll(".js-reserve").forEach(function (a) { a.href = RESERVE_URL; a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll(".btn-note").forEach(function (p) { p.remove(); });
+}
+</script>
+</body>
+</html>

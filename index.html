@@ -141,6 +141,12 @@ table.cmp .no{color:#6E6890}
 .ladder{margin-top:14px;font-size:14px;text-align:left;color:var(--muted)}
 .ladder div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 2px}
 .ladder div:first-child{font-weight:900;color:#fff}
+.ladder div.now{background:rgba(210,80,251,.16);border:1px solid rgba(210,80,251,.6);border-radius:4px;padding:6px 8px}
+.ladder .tag{display:inline-block;background:var(--grad);color:#fff;font-size:11px;font-weight:900;padding:0 6px;border-radius:3px;margin-left:6px;vertical-align:1px}
+.ladder div.more{color:var(--muted);border-bottom:none;font-size:13px}
+.price .up{margin-top:8px;font-weight:700;font-size:15px}
+.price-lead{text-align:center;font-weight:900;font-size:20px;margin:0 0 18px}
+.price-close{text-align:center;margin-top:18px;font-weight:900;font-size:18px;line-height:1.8}
 /* FAQ */
 details{background:var(--card);border-radius:12px;margin-bottom:10px;border:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;padding:16px 44px 16px 52px;font-weight:900;color:#fff;position:relative}
@@ -417,7 +423,7 @@ ul.fuda li::before{display:none}
     <li><b>資料はまとまっていなくて大丈夫です。</b>メモ・過去の資料・今使っている文面を、そのまま渡してください。整理と設計は、僕の仕事です。</li>
     <li><b>納品するのは、あなた専用のフォルダとスキルです。</b>どの仕事をどのスキルに任せるか、情報をどこに置くかまで決めて、お渡しします。</li>
     <li><b>最初の設計を任せると、その後が速くなります。</b>何をどこに置くかが決まっていれば、スキルを足す時も直す時も、迷わずに済む。</li>
-    <li><b>1社ずつ作るため、受けられる数に限りがあります。</b>価格は5社ご成約ごとに上がります。</li>
+    <li><b>1社ずつ作るため、受けられる数に限りがあります。</b>220万円は最初の5社だけで、6社目からは245万円に上がります。</li>
     <li><b>①で足りる方には、①がお勧めです。</b>個別相談で事業を伺って、構築まで要らないと思ったら、僕からそうお伝えします。</li>
    </ul>
   </div>
@@ -487,30 +493,34 @@ ul.fuda li::before{display:none}
  <div class="wrap">
   <h2>料金</h2>
   <p class="en">Price</p>
+  <p class="price-lead">価格は、ご契約が増えるたびに上がります</p>
   <div class="price">
    <div class="box">
     <h3>① 星川AI丸投げ顧問</h3>
     <div class="yen">128<small>万円</small></div>
-    <span class="first">最初の15社だけの価格です</span>
+    <span class="first">128万円は、最初の15社だけです</span>
+    <p class="up">16社目からは、143万円に上がります</p>
     <div class="ladder">
-     <div><span>1〜15社目</span><span>128万円</span></div>
+     <div class="now"><span>1〜15社目<span class="tag">今</span></span><span>128万円</span></div>
      <div><span>16〜30社目</span><span>143万円</span></div>
      <div><span>31〜45社目</span><span>158万円</span></div>
+     <div class="more"><span>この先も、15社ごとに</span><span>15万円上がる</span></div>
     </div>
-    <p class="small" style="margin-top:8px">15社ご成約ごとに15万円ずつ上がります</p>
    </div>
    <div class="box p2">
     <h3>② 星川丸投げ個別AI構築</h3>
     <div class="yen">220<small>万円</small></div>
-    <span class="first">最初の5社だけの価格です</span>
+    <span class="first">220万円は、最初の5社だけです</span>
+    <p class="up">6社目からは、245万円に上がります</p>
     <div class="ladder">
-     <div><span>1〜5社目</span><span>220万円</span></div>
+     <div class="now"><span>1〜5社目<span class="tag">今</span></span><span>220万円</span></div>
      <div><span>6〜10社目</span><span>245万円</span></div>
      <div><span>11〜15社目</span><span>270万円</span></div>
+     <div class="more"><span>この先も、5社ごとに</span><span>25万円上がる</span></div>
     </div>
-    <p class="small" style="margin-top:8px">5社ご成約ごとに25万円ずつ上がります</p>
    </div>
   </div>
+  <p class="price-close">今の価格で入れるのは、最初の枠の方だけです<br>先に始めるほど、安く始められます</p>
   <p style="text-align:center;margin-top:12px"><span class="kakunin">要確認：税込か税抜か</span> <span class="kakunin">要確認：お支払い方法（カード一括・銀行振込）と分割の有無</span></p>
   <p style="text-align:center;margin-top:8px;font-weight:700">期間はどちらも1年。サポートは3名まで。</p>
   <p class="small" style="text-align:center;margin-top:8px">星川顧問は、売上・集客・業務時間の削減などの成果を保証する商品ではありません。</p>
